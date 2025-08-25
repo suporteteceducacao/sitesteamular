@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Educacional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .team-member img {
+            transition: all 0.3s ease;
+        }
+        .team-member:hover img {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        .resource-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-2">
+                        PE
+                    </div>
+                    <span class="text-xl font-bold text-gray-800">Portal Educacional</span>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-gray-800 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+                
+                <!-- Navigation Links -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-blue-600 font-medium">Home</a>
+                    <a href="#news" class="text-gray-800 hover:text-blue-600 transition">Notícias</a>
+                    <a href="#project" class="text-gray-800 hover:text-blue-600 transition">Projeto</a>
+                    <a href="#team" class="text-gray-800 hover:text-blue-600 transition">Equipe</a>
+                    <a href="#resources" class="text-gray-800 hover:text-blue-600 transition">Recursos</a>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="#home" class="block py-2 text-blue-600 font-medium">Home</a>
+                <a href="#news" class="block py-2 text-gray-800 hover:text-blue-600 transition">Notícias</a>
+                <a href="#project" class="block py-2 text-gray-800 hover:text-blue-600 transition">Projeto</a>
+                <a href="#team" class="block py-2 text-gray-800 hover:text-blue-600 transition">Equipe</a>
+                <a href="#resources" class="block py-2 text-gray-800 hover:text-blue-600 transition">Recursos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 animate-fade-in">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Transformando a Educação Digital</h1>
+                    <p class="text-xl mb-8">Recursos inovadores e notícias atualizadas para educadores e estudantes</p>
+                    <div class="flex space-x-4">
+                        <a href="#news" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition">Ver Notícias</a>
+                        <a href="#resources" class="border-2 border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:text-blue-600 transition">Recursos</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center animate-fade-in">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" 
+                         alt="Educação digital" 
+                         class="rounded-lg shadow-2xl max-w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Últimas Notícias</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- News Card 1 -->
+                <div class="news-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80" 
+                         alt="Novo curso online" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-blue-600 text-sm font-medium">Cursos</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-gray-800">Lançamento do novo curso de programação para educadores</h3>
+                        <p class="text-gray-600 mb-4">O curso abordará conceitos básicos de programação para professores que desejam incorporar tecnologia em suas aulas.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500 text-sm">15/06/2023</span>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Ler mais →</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- News Card 2 -->
+                <div class="news-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                         alt="Evento educacional" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-green-600 text-sm font-medium">Eventos</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-gray-800">Congresso de Educação Digital acontece em agosto</h3>
+                        <p class="text-gray-600 mb-4">O maior evento de educação digital do país reunirá especialistas e educadores para discutir o futuro da aprendizagem.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500 text-sm">10/06/2023</span>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Ler mais →</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- News Card 3 -->
+                <div class="news-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1422&q=80" 
+                         alt="Pesquisa educacional" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-purple-600 text-sm font-medium">Pesquisa</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-gray-800">Estudo revela aumento no uso de plataformas educacionais</h3>
+                        <p class="text-gray-600 mb-4">Pesquisa nacional mostra crescimento de 40% no uso de ferramentas digitais por escolas públicas nos últimos 2 anos.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500 text-sm">05/06/2023</span>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Ler mais →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button id="load-more-news" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition">
+                    Carregar Mais Notícias
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Presentation -->
+    <section id="project" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D3D%3D&auto=format&fit=crop&w=1471&q=80" 
+                         alt="Projeto educacional" 
+                         class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800">Sobre o Projeto</h2>
+                    <p class="text-gray-600 mb-4">O Portal Educacional nasceu da necessidade de centralizar recursos digitais de qualidade para educadores e estudantes em um único espaço acessível e intuitivo.</p>
+                    <p class="text-gray-600 mb-6">Nosso objetivo é democratizar o acesso a ferramentas educacionais inovadoras, promovendo a inclusão digital e o desenvolvimento de competências para o século XXI.</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-graduation-cap text-blue-600 text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-lg mb-2 text-gray-800">Missão</h3>
+                            <p class="text-gray-600">Oferecer recursos educacionais de qualidade para todos, independentemente de localização ou condição socioeconômica.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-lightbulb text-green-600 text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-lg mb-2 text-gray-800">Visão</h3>
+                            <p class="text-gray-600">Ser referência nacional em educação digital até 2025, impactando positivamente 1 milhão de estudantes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Conheça Nossa Equipe</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Team Member 1 -->
+                <div class="team-member text-center">
+                    <div class="w-40 h-40 mx-auto mb-4 overflow-hidden rounded-full border-4 border-blue-100">
+                        <img src="https://randomuser.me/api/portraits/women/43.jpg" 
+                             alt="Ana Silva" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Ana Silva</h3>
+                    <p class="text-blue-600 font-medium mb-2">Coordenadora Pedagógica</p>
+                    <p class="text-gray-600">Mestra em Educação com 10 anos de experiência em tecnologia educacional.</p>
+                    <div class="flex justify-center space-x-3 mt-3">
+                        <a href="#" class="text-blue-600 hover:text-blue-800"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-gray-800"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="team-member text-center">
+                    <div class="w-40 h-40 mx-auto mb-4 overflow-hidden rounded-full border-4 border-blue-100">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" 
+                             alt="Carlos Mendes" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Carlos Mendes</h3>
+                    <p class="text-blue-600 font-medium mb-2">Desenvolvedor Chefe</p>
+                    <p class="text-gray-600">Especialista em desenvolvimento de plataformas educacionais e UX Design.</p>
+                    <div class="flex justify-center space-x-3 mt-3">
+                        <a href="#" class="text-blue-600 hover:text-blue-800"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-gray-800"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="team-member text-center">
+                    <div class="w-40 h-40 mx-auto mb-4 overflow-hidden rounded-full border-4 border-blue-100">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" 
+                             alt="Juliana Costa" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Juliana Costa</h3>
+                    <p class="text-blue-600 font-medium mb-2">Designer Instrucional</p>
+                    <p class="text-gray-600">Cria experiências de aprendizagem envolventes e pedagogicamente sólidas.</p>
+                    <div class="flex justify-center space-x-3 mt-3">
+                        <a href="#" class="text-blue-600 hover:text-blue-800"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-gray-800"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Team Member 4 -->
+                <div class="team-member text-center">
+                    <div class="w-40 h-40 mx-auto mb-4 overflow-hidden rounded-full border-4 border-blue-100">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" 
+                             alt="Ricardo Almeida" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800">Ricardo Almeida</h3>
+                    <p class="text-blue-600 font-medium mb-2">Especialista em Conteúdo</p>
+                    <p class="text-gray-600">Doutor em Educação com foco em metodologias ativas e aprendizagem digital.</p>
+                    <div class="flex justify-center space-x-3 mt-3">
+                        <a href="#" class="text-blue-600 hover:text-blue-800"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-600 hover:text-gray-800"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Recursos Educacionais</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Resource Card 1 -->
+                <div class="resource-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300 h-full flex flex-col">
+                    <div class="p-6 flex-grow">
+                        <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-book text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Guia de Metodologias Ativas</h3>
+                        <p class="text-gray-600 mb-4">Material completo com estratégias para implementar metodologias ativas em sala de aula, tanto presencial quanto virtual.</p>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium flex items-center">
+                            Acessar Recurso <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Resource Card 2 -->
+                <div class="resource-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300 h-full flex flex-col">
+                    <div class="p-6 flex-grow">
+                        <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-laptop-code text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Curso de Programação para Educadores</h3>
+                        <p class="text-gray-600 mb-4">Introdução à programação com Python, focada em aplicações educacionais e criação de materiais interativos.</p>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium flex items-center">
+                            Acessar Recurso <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Resource Card 3 -->
+                <div class="resource-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300 h-full flex flex-col">
+                    <div class="p-6 flex-grow">
+                        <div class="w-14 h-14 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-chalkboard-teacher text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-800">Kit de Ferramentas Digitais</h3>
+                        <p class="text-gray-600 mb-4">Coleção das melhores ferramentas digitais para educação, com tutoriais e casos de uso em diferentes disciplinas.</p>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium flex items-center">
+                            Acessar Recurso <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition">
+                    Ver Todos os Recursos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-2">
+                            PE
+                        </div>
+                        <span class="text-xl font-bold">Portal Educacional</span>
+                    </div>
+                    <p class="text-gray-400">Transformando a educação através da tecnologia e inovação.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Links Rápidos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#news" class="text-gray-400 hover:text-white transition">Notícias</a></li>
+                        <li><a href="#project" class="text-gray-400 hover:text-white transition">Projeto</a></li>
+                        <li><a href="#team" class="text-gray-400 hover:text-white transition">Equipe</a></li>
+                        <li><a href="#resources" class="text-gray-400 hover:text-white transition">Recursos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Contato</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-blue-400"></i>
+                            <span class="text-gray-400">contato@portaleducacional.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2 text-blue-400"></i>
+                            <span class="text-gray-400">(11) 1234-5678</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2 text-blue-400"></i>
+                            <span class="text-gray-400">São Paulo, Brasil</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Redes Sociais</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center text-white hover:bg-blue-600 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center text-white hover:bg-blue-400 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center text-white hover:bg-pink-600 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center text-white hover:bg-blue-700 transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <h4 class="font-medium mb-2">Assine nossa newsletter</h4>
+                        <div class="flex">
+                            <input type="email" placeholder="Seu e-mail" class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-800 w-full">
+                            <button class="bg-blue-600 px-4 py-2 rounded-r-lg hover:bg-blue-700 transition">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Portal Educacional. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-blue-600 text-white rounded-full shadow-lg hover:bg-blue-700 transition hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Load more news functionality
+        document.getElementById('load-more-news').addEventListener('click', function() {
+            const newsContainer = document.querySelector('#news .grid');
+            
+            // Simulate loading more news (in a real app, this would be an API call)
+            const newNews = [
+                {
+                    category: 'Tecnologia',
+                    color: 'text-purple-600',
+                    title: 'Novo aplicativo auxilia no ensino de matemática',
+                    description: 'Plataforma utiliza inteligência artificial para adaptar exercícios ao nível de cada estudante.',
+                    date: '01/06/2023',
+                    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80'
+                },
+                {
+                    category: 'Pesquisa',
+                    color: 'text-green-600',
+                    title: 'Estudo mostra impacto positivo de games educativos',
+                    description: 'Pesquisa revela que estudantes que usaram games educativos tiveram melhora de 30% no desempenho.',
+                    date: '28/05/2023',
+                    image: 'https://images.unsplash.com/photo-1596495577886-d920f1fb7238?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1474&q=80'
+                }
+            ];
+            
+            newNews.forEach(news => {
+                const newsCard = document.createElement('div');
+                newsCard.className = 'news-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300 animate-fade-in';
+                newsCard.innerHTML = `
+                    <img src="${news.image}" 
+                         alt="${news.title}" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="${news.color} text-sm font-medium">${news.category}</span>
+                        <h3 class="text-xl font-bold mt-2 mb-3 text-gray-800">${news.title}</h3>
+                        <p class="text-gray-600 mb-4">${news.description}</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-500 text-sm">${news.date}</span>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Ler mais →</a>
+                        </div>
+                    </div>
+                `;
+                newsContainer.appendChild(newsCard);
+            });
+            
+            // Disable button after "loading all news"
+            this.textContent = 'Todas as notícias carregadas';
+            this.classList.remove('bg-blue-600', 'hover:bg-blue-700');
+            this.classList.add('bg-gray-400', 'cursor-not-allowed');
+            this.disabled = true;
+        });
+    </script>
+</body>
+</html>
